@@ -24,8 +24,8 @@
 </td>
 <td valign="top" width="50%">
 <h3><a href="https://github.com/Shy4n7/GalaxyMorphologyClassifier">GalaxyMorphologyClassifier</a></h3>
-<p>Galaxy morphology classifier on Galaxy10 DECaLS: a PyTorch ensemble served through FastAPI with a React dashboard.</p>
-<p><img src="https://img.shields.io/badge/87.97%%20accuracy-0f766e?style=flat-square" alt="87.97% accuracy"/> <img src="https://img.shields.io/badge/PyTorch-1e1b4b?style=flat-square&logo=pytorch&logoColor=a78bfa" alt="PyTorch"/> <img src="https://img.shields.io/badge/FastAPI-1e1b4b?style=flat-square&logo=fastapi&logoColor=a78bfa" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-1e1b4b?style=flat-square&logo=react&logoColor=a78bfa" alt="React"/></p>
+<p>Galaxy morphology classifier on Galaxy10 DECaLS: a PyTorch ensemble of three models with Grad-CAM heatmaps, served by a Flask web app.</p>
+<p><img src="https://img.shields.io/badge/87.97%25%20best%20single%20model-0f766e?style=flat-square" alt="87.97% test accuracy, best single model"/> <img src="https://img.shields.io/badge/PyTorch-1e1b4b?style=flat-square&logo=pytorch&logoColor=a78bfa" alt="PyTorch"/> <img src="https://img.shields.io/badge/Flask-1e1b4b?style=flat-square&logo=flask&logoColor=a78bfa" alt="Flask"/></p>
 </td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 
 I am a third-year B.Sc. Artificial Intelligence and Machine Learning student at Rathinam Global University, Coimbatore (graduating 2027). My work sits where research methods meet working software: I like taking a model from an idea to something people can actually use, and being honest about how well it works.
 
-At AdroIT I am the first ML intern on the development team. I build and ship retrieval-augmented generation (RAG) services for real products, and I spend as much time on latency, cost, security and testing as on the model itself. Alongside that, I build software for clients as a developer at Niyosoft Technologies.
+From July to October 2026 I was the first ML intern on the development team at AdroIT. I built and shipped retrieval-augmented generation (RAG) services for real products, and spent as much time on latency, cost, security and testing as on the model itself. I now build software for clients as a contract developer at Niyosoft Technologies.
 
 ## What I work on
 
@@ -72,7 +72,10 @@ At AdroIT I am the first ML intern on the development team. I build and ship ret
 
 ## Open source
 
-Merged contribution to [pytorch/examples](https://github.com/pytorch/examples), fixing how the ImageNet example resumes its learning rate.
+Two pull requests to [pytorch/examples](https://github.com/pytorch/examples), both in review:
+
+- [#1420](https://github.com/pytorch/examples/pull/1420): keep an explicitly set learning rate when the ImageNet example resumes training
+- [#1421](https://github.com/pytorch/examples/pull/1421): update the PyTorch requirement for the DDP tutorial
 
 ## Stack
 
