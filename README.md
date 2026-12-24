@@ -31,7 +31,7 @@
 <tr>
 <td valign="top" width="50%">
 <h3><a href="https://github.com/Shy4n7/QViT-Exo">QViT-Exo</a></h3>
-<p>Quantum-enhanced Vision Transformer for exoplanet transit classification, with QONN attention and conformal prediction.</p>
+<p>Exoplanet search and transit vetting on NASA Kepler and TESS data, with conformal prediction and a controlled test of a quantum layer, which did not help.</p>
 <p><img src="https://img.shields.io/badge/PyTorch-1e1b4b?style=flat-square&logo=pytorch&logoColor=a78bfa" alt="PyTorch"/> <img src="https://img.shields.io/badge/Quantum%20ML-1e1b4b?style=flat-square" alt="Quantum ML"/> <img src="https://img.shields.io/badge/Conformal%20prediction-1e1b4b?style=flat-square" alt="Conformal prediction"/></p>
 </td>
 <td valign="top" width="50%">
@@ -72,7 +72,7 @@ At AdroIT I am the first ML intern on the development team. I build and ship ret
 
 ## Open source
 
-Merged contribution to [pytorch/examples](https://github.com/pytorch/examples), fixing how the ImageNet example resumes its learning rate.
+Merged documentation fix in [scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/33912). Two fixes in review at [pytorch/examples](https://github.com/pytorch/examples): how the ImageNet example resumes its learning rate, and the DDP tutorial's PyTorch version.
 
 ## Stack
 
